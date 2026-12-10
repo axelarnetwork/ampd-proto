@@ -8,8 +8,6 @@ enum Algorithm {
   ALGORITHM_UNSPECIFIED = 0;
   ALGORITHM_ECDSA = 1;
   ALGORITHM_ED25519 = 2;
-  // ML-DSA-65 (FIPS 204): raw FIPS 204 public key (1952 bytes) and signature
-  // (3309 bytes), pure ML-DSA with an empty context over the message as is
   ALGORITHM_ML_DSA_65 = 3;
 }
 
