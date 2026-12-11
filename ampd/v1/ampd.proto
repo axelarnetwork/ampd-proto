@@ -8,6 +8,7 @@ enum Algorithm {
   ALGORITHM_UNSPECIFIED = 0;
   ALGORITHM_ECDSA = 1;
   ALGORITHM_ED25519 = 2;
+  ALGORITHM_ML_DSA_65 = 3;
 }
 
 message KeyId {
